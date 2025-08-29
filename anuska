@@ -1,0 +1,100 @@
+Peer Review Template
+1.Unit Testing
+
+Are there unit tests for the API?
+
+ Yes
+
+ No
+Comments:
+
+Are there unit tests for the model?
+
+ Yes
+
+ No
+Comments:
+
+Are there unit tests for the logging?
+
+ Yes
+
+ No
+Comments:
+
+Can all of the unit tests be run with a single script and do all of the unit tests pass?
+
+ Yes
+
+ No
+Comments:
+
+2.Monitoring & Safety
+
+Is there a mechanism to monitor performance?
+
+ Yes
+
+ No
+Comments:
+
+Was there an attempt to isolate the read/write unit tests from production models and logs?
+
+ Yes
+
+ No
+Comments:
+
+3.API Functionality
+
+Does the API work as expected? (e.g., country-specific predictions & all countries combined)
+
+ Yes
+
+ No
+Comments:
+
+4.Automation & Workflow
+
+Does the data ingestion exist as a function or script to facilitate automation?
+
+ Yes
+
+ No
+Comments:
+
+Were multiple models compared?
+
+ Yes
+
+ No
+Comments:
+
+Did the EDA investigation use visualizations?
+
+ Yes
+
+ No
+Comments:
+
+5.Deployment & Visualization
+
+Is everything containerized within a working Docker image?
+
+ Yes
+
+ No
+Comments:
+
+Did they use a visualization to compare their model to the baseline model?
+
+ Yes
+
+ No
+Comments:
+
+Overall Feedback
+
+Strengths:
+
+Areas for Improvement:
